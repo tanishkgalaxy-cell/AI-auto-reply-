@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gemini AI Auto Reply"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/etApiKey"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="यहाँ Gemini API Key डालें"
+        android:inputType="textPassword"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/etCustomPrompt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="AI को निर्देश दें (जैसे: हिंदी में छोटा जवाब दो)"
+        android:layout_marginBottom="16dp" />
+
+    <Switch
+        android:id="@+id/switchEnable"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Auto Reply चालू करें"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="सेव करें"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnPermission"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Notification Permission दें" />
+
+</LinearLayout>
